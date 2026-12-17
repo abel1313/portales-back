@@ -11,7 +11,11 @@ public class CorsConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")
-                .allowedOrigins("http://localhost:4200","https://portales-front.vercel.app")
+                .allowedOriginPatterns(
+                        "http://localhost:*",
+                        "https://portales-front.vercel.app",
+                        "https://portales-front-*.vercel.app"
+                )
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                 .allowedHeaders("*");
     }
