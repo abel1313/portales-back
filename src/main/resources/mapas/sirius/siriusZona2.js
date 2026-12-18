@@ -1,34 +1,34 @@
 {
   "mapa": "sirius",
-  "nombreZona": "zona 2",
-  "numeroZona": 2,
+  "nombreZona": "zona 3",
+  "numeroZona": 3,
   "listPortales": [
     {
       "namePortal": "bootes",
       "numeroPortal": 1,
       "descPortal": "izq arriba",
-      "irZona": 3,
+      "irZona": 4,
       "aparecerPortal": 2
     },
     {
       "namePortal": "bootes",
       "numeroPortal": 2,
       "descPortal": "der arriba",
-      "irZona": 1,
+      "irZona": 2,
       "aparecerPortal": 1
     },
     {
       "namePortal": "alcyone",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 3,
+      "irZona": 4,
       "aparecerPortal": 1
     },
     {
       "namePortal": "maia",
       "numeroPortal": 4,
       "descPortal": "der abajo",
-      "irZona": 1,
+      "irZona": 2,
       "aparecerPortal": 1
     }
   ]

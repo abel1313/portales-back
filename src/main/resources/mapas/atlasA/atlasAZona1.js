@@ -1,34 +1,34 @@
 {
   "mapa": "atlas A",
-  "nombreZona": "zona 1",
-  "numeroZona": 1,
+  "nombreZona": "zona 2",
+  "numeroZona": 2,
   "listPortales": [
     {
       "namePortal": "volantis",
       "numeroPortal": 1,
       "descPortal": "izq arriba",
-      "irZona": 1,
+      "irZona": 2,
       "aparecerPortal": 3
     },
     {
       "namePortal": "helvetios",
       "numeroPortal": 2,
       "descPortal": "der arriba",
-      "irZona": 3,
+      "irZona": 4,
       "aparecerPortal": 2
     },
     {
       "namePortal": "maia",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 0,
+      "irZona": 1,
       "aparecerPortal": 2
     },
     {
       "namePortal": "persei",
       "numeroPortal": 4,
       "descPortal": "der abajo",
-      "irZona": 3,
+      "irZona": 4,
       "aparecerPortal": 2
     }
   ]
