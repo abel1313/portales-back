@@ -1,31 +1,35 @@
- {
- "mapa": "bootes",
+{
+  "mapa": "bootes",
   "nombreZona": "zona 3",
   "numeroZona": 3,
-  "listPortales": [{
-    "namePortal": "sadatoni",
-    "numeroPortal": 1,
-    "descPortal": "arriba izq 1",
-    "irZona": 2,
-    "aparecerPortal": 4
-  }, {
-    "namePortal": "sirius",
-    "numeroPortal": 2,
-    "descPortal": "arriba der 2",
-    "irZona": 2,
-    "aparecerPortal": 1
-  }, {
-    "namePortal": "eridani",
-    "numeroPortal": 3,
-    "descPortal": "abajo izq 3",
-    "irZona": 0,
-    "aparecerPortal": 4
-  }, {
-    "namePortal": "maia",
-    "numeroPortal": 4,
-    "descPortal": "abajo der 4",
-    "irZona": 0,
-    "aparecerPortal": 3
-  }]
+  "listPortales": [
+    {
+      "namePortal": "atlas A",
+      "numeroPortal": 1,
+      "descPortal": "izq arriba",
+      "irZona": 3,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "sirius",
+      "numeroPortal": 2,
+      "descPortal": "der arriba",
+      "irZona": 2,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "auriga",
+      "numeroPortal": 3,
+      "descPortal": "izq abajo",
+      "irZona": 3,
+      "aparecerPortal": 3
+    },
+    {
+      "namePortal": "alcyone",
+      "numeroPortal": 4,
+      "descPortal": "der abajo",
+      "irZona": 0,
+      "aparecerPortal": 1
+    }
+  ]
 }
-

@@ -1,32 +1,33 @@
- {
- "mapa": "auriga",
+{
+  "mapa": "auriga",
   "nombreZona": "zona 1",
   "numeroZona": 1,
-  "listPortales": [{
-      "namePortal": "auriga",
+  "listPortales": [
+    {
+      "namePortal": "atlas C",
       "numeroPortal": 1,
-      "descPortal": "izq arriba 0",
+      "descPortal": "izq arriba",
       "irZona": 3,
-      "aparecerPortal": 4
+      "aparecerPortal": 2
     },
     {
-      "namePortal": "eridani",
+      "namePortal": "volantis",
       "numeroPortal": 2,
-      "descPortal": "der arriba 1",
-      "irZona": 3,
-      "aparecerPortal": 1
-    },
-    {
-      "namePortal": "maia",
-      "numeroPortal": 3,
-      "descPortal": "izq abajo 2",
-      "irZona": 3,
-      "aparecerPortal": 4
+      "descPortal": "der arriba",
+      "irZona": 1,
+      "aparecerPortal": 2
     },
     {
       "namePortal": "cygni",
+      "numeroPortal": 3,
+      "descPortal": "izq abajo",
+      "irZona": 2,
+      "aparecerPortal": 2
+    },
+    {
+      "namePortal": "aquila",
       "numeroPortal": 4,
-      "descPortal": "der abajo 3",
+      "descPortal": "der abajo",
       "irZona": 2,
       "aparecerPortal": 2
     }

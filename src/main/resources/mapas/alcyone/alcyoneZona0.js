@@ -1,36 +1,35 @@
-
+{
+  "mapa": "alcyone",
+  "nombreZona": "zona 0",
+  "numeroZona": 0,
+  "listPortales": [
     {
- "mapa": "alcyone",
-    "nombreZona":"zona 0",
-    "numeroZona":0,
-    "listPortales":[
-      {
-      "namePortal":"alcyone",
-      "numeroPortal":1,
-      "descPortal":"izq arriba",
+      "namePortal": "bootes",
+      "numeroPortal": 1,
+      "descPortal": "izq arriba",
       "irZona": 3,
-      "aparecerPortal":0
-      },
-      {
-      "namePortal":"sadatoni",
-      "numeroPortal":2,
-      "descPortal":"der arriba",
+      "aparecerPortal": 4
+    },
+    {
+      "namePortal": "persei",
+      "numeroPortal": 2,
+      "descPortal": "der arriba",
       "irZona": 3,
-      "aparecerPortal":0
-      },
-      {
-      "namePortal":"sirius",
-      "numeroPortal":3,
-      "descPortal":"izq abajo",
+      "aparecerPortal": 3
+    },
+    {
+      "namePortal": "atlas B",
+      "numeroPortal": 3,
+      "descPortal": "izq abajo",
       "irZona": 3,
-      "aparecerPortal":0
-      },
-      {
-      "namePortal":"atlas b",
-      "numeroPortal":4,
-      "descPortal":"der abajo",
-      "irZona": 3,
-      "aparecerPortal":0
-      }
-    ]}
-
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "maia",
+      "numeroPortal": 4,
+      "descPortal": "der abajo",
+      "irZona": 1,
+      "aparecerPortal": 3
+    }
+  ]
+}

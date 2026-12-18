@@ -1,35 +1,35 @@
- {
- "mapa": "atlas c",
+{
+  "mapa": "atlas C",
   "nombreZona": "zona 2",
   "numeroZona": 2,
-  "listPortales": [{
-      "namePortal": "orion",
+  "listPortales": [
+    {
+      "namePortal": "cygni",
       "numeroPortal": 1,
-      "descPortal": "arriba izq 0",
-      "irZona": 2,
-      "aparecerPortal": 3
+      "descPortal": "izq arriba",
+      "irZona": 1,
+      "aparecerPortal": 1
     },
     {
-      "namePortal": "atlas b",
+      "namePortal": "sadatoni",
       "numeroPortal": 2,
-      "descPortal": "arriba der 1",
-      "irZona": 0,
-      "aparecerPortal": 3
-    },
-    {
-      "namePortal": "helvetios",
-      "numeroPortal": 3,
-      "descPortal": "abajo izq 2",
-      "irZona": 0,
+      "descPortal": "der arriba",
+      "irZona": 1,
       "aparecerPortal": 2
     },
     {
-      "namePortal": "aquila",
-      "numeroPortal": 4,
-      "descPortal": "abajo der 3",
+      "namePortal": "eridani",
+      "numeroPortal": 3,
+      "descPortal": "izq abajo",
       "irZona": 2,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "atlas C",
+      "numeroPortal": 4,
+      "descPortal": "der abajo",
+      "irZona": 3,
       "aparecerPortal": 3
     }
   ]
 }
-

@@ -1,32 +1,35 @@
- {
- "mapa": "auriga",
+{
+  "mapa": "auriga",
   "nombreZona": "zona 0",
   "numeroZona": 0,
-  "listPortales": [{
-    "namePortal": "atlas b",
-    "numeroPortal": 1,
-    "descPortal": "izq arriba 0",
-    "irZona": 2,
-    "aparecerPortal": 3
-  }, {
-    "namePortal": "helvetios",
-    "numeroPortal": 2,
-    "descPortal": "der arriba 1",
-    "irZona": 0,
-    "aparecerPortal": 4
-  }, {
-    "namePortal": "atlas c",
-    "numeroPortal": 3,
-    "descPortal": "izq abajo 2",
-    "irZona": 0,
-    "aparecerPortal": 2
-  }, {
-    "namePortal": "maia",
-    "numeroPortal": 4,
-    "descPortal": "der abajo 3",
-    "irZona": 3,
-    "aparecerPortal": 1
-  }]
+  "listPortales": [
+    {
+      "namePortal": "sadatoni",
+      "numeroPortal": 1,
+      "descPortal": "izq arriba",
+      "irZona": 0,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "sadatoni",
+      "numeroPortal": 2,
+      "descPortal": "der arriba",
+      "irZona": 1,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "aquila",
+      "numeroPortal": 3,
+      "descPortal": "izq abajo",
+      "irZona": 1,
+      "aparecerPortal": 2
+    },
+    {
+      "namePortal": "atlas B",
+      "numeroPortal": 4,
+      "descPortal": "der abajo",
+      "irZona": 1,
+      "aparecerPortal": 2
+    }
+  ]
 }
-
-

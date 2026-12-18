@@ -122,7 +122,8 @@ public class RutaService {
             Paso paso = padre.get(actual);
             ruta.add(
                     paso.anterior +
-                            " --(Portal " + paso.portal.getNumeroPortal() + ")--> " +
+                            " --(Portal " + paso.portal.getNumeroPortal() +
+                            " · " + paso.portal.getDescPortal() + ")--> " +
                             actual
             );
             actual = paso.anterior;

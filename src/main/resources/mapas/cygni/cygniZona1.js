@@ -1,31 +1,35 @@
- {
- "mapa": "cygni",
+{
+  "mapa": "cygni",
   "nombreZona": "zona 1",
   "numeroZona": 1,
-  "listPortales": [{
-    "namePortal": "helvetios",
-    "numeroPortal": 1,
-    "descPortal": "arriba izq 1",
-    "irZona": 1,
-    "aparecerPortal": 2
-  }, {
-    "namePortal": "atlas a",
-    "numeroPortal": 2,
-    "descPortal": "arriba der 2",
-    "irZona": 0,
-    "aparecerPortal": 3
-  }, {
-    "namePortal": "eridani",
-    "numeroPortal": 3,
-    "descPortal": "abajo izq 3",
-    "irZona": 2,
-    "aparecerPortal": 3
-  }, {
-    "namePortal": "volantis",
-    "numeroPortal": 4,
-    "descPortal": "abajo der 4",
-    "irZona": 1,
-    "aparecerPortal": 3
-  }]
+  "listPortales": [
+    {
+      "namePortal": "atlas C",
+      "numeroPortal": 1,
+      "descPortal": "izq arriba",
+      "irZona": 2,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "persei",
+      "numeroPortal": 2,
+      "descPortal": "der arriba",
+      "irZona": 1,
+      "aparecerPortal": 1
+    },
+    {
+      "namePortal": "sirius",
+      "numeroPortal": 3,
+      "descPortal": "izq abajo",
+      "irZona": 0,
+      "aparecerPortal": 4
+    },
+    {
+      "namePortal": "orion",
+      "numeroPortal": 4,
+      "descPortal": "der abajo",
+      "irZona": 2,
+      "aparecerPortal": 2
+    }
+  ]
 }
-
