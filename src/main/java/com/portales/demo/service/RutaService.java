@@ -39,7 +39,14 @@ public class RutaService {
     );
 
     private final List<PortalJson> mapas = listaMapas();
-    
+
+    public PortalJson obtenerZona(String mapa, int zona) {
+        return mapas.stream()
+                .filter(m -> m.getMapa().equalsIgnoreCase(mapa) && m.getNumeroZona() == zona)
+                .findFirst()
+                .orElse(null);
+    }
+
     public List<String> buscarRutaMasCorta(
             String mapaInicio,
             int zonaInicio,
