@@ -1,34 +1,34 @@
 {
   "mapa": "eridani",
-  "nombreZona": "zona 4",
-  "numeroZona": 4,
+  "nombreZona": "zona 3",
+  "numeroZona": 3,
   "listPortales": [
     {
-      "namePortal": "atlas A",
+      "namePortal": "volantis",
       "numeroPortal": 1,
       "descPortal": "izq arriba",
-      "irZona": 4,
-      "aparecerPortal": 2
+      "irZona": 3,
+      "aparecerPortal": 1
     },
     {
       "namePortal": "volantis",
       "numeroPortal": 2,
       "descPortal": "der arriba",
-      "irZona": 1,
+      "irZona": 0,
       "aparecerPortal": 3
     },
     {
       "namePortal": "helvetios",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 1,
+      "irZona": 0,
       "aparecerPortal": 2
     },
     {
       "namePortal": "volantis",
       "numeroPortal": 4,
       "descPortal": "der abajo",
-      "irZona": 4,
+      "irZona": 3,
       "aparecerPortal": 2
     }
   ]

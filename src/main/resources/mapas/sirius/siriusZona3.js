@@ -1,34 +1,34 @@
 {
   "mapa": "sirius",
-  "nombreZona": "zona 4",
-  "numeroZona": 4,
+  "nombreZona": "zona 3",
+  "numeroZona": 3,
   "listPortales": [
     {
       "namePortal": "volantis",
       "numeroPortal": 1,
       "descPortal": "izq arriba",
-      "irZona": 3,
+      "irZona": 2,
       "aparecerPortal": 3
     },
     {
       "namePortal": "persei",
       "numeroPortal": 2,
       "descPortal": "der arriba",
-      "irZona": 3,
+      "irZona": 2,
       "aparecerPortal": 1
     },
     {
-      "namePortal": "atlas C",
+      "namePortal": "volantis",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 1,
-      "aparecerPortal": 1
+      "irZona": 3,
+      "aparecerPortal": 3
     },
     {
       "namePortal": "maia",
       "numeroPortal": 4,
       "descPortal": "der abajo",
-      "irZona": 4,
+      "irZona": 3,
       "aparecerPortal": 1
     }
   ]
