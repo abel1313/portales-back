@@ -36,6 +36,24 @@ public class DiagnosticoController {
         return resultado;
     }
 
+    @GetMapping("/tailscale-status")
+    public String estadoTailscale() {
+        try {
+            Process p = new ProcessBuilder("tailscale", "status")
+                    .redirectErrorStream(true)
+                    .start();
+            boolean termino = p.waitFor(10, java.util.concurrent.TimeUnit.SECONDS);
+            String salida = new String(p.getInputStream().readAllBytes());
+            if (!termino) {
+                p.destroyForcibly();
+                return "TIMEOUT esperando 'tailscale status'. Salida parcial: " + salida;
+            }
+            return "exit=" + p.exitValue() + "\n" + salida;
+        } catch (Exception e) {
+            return "ERROR ejecutando 'tailscale status': " + e.getClass().getSimpleName() + " - " + e.getMessage();
+        }
+    }
+
     private String probar(String url) {
         try {
             HttpClient client = HttpClient.newBuilder()
