@@ -114,11 +114,11 @@ public class LaberintoService {
                     .build();
 
             HttpResponse<String> resp = client.send(req, HttpResponse.BodyHandlers.ofString());
-            log.info("Reenviado a {} ({}): HTTP {} - {}", cuenta.nombre(), cuenta.uuid(), resp.statusCode(), resp.body());
-            return cuenta.nombre() + ": HTTP " + resp.statusCode();
+            log.info("Reenviado a {} ({}): url={} HTTP {} - {}", cuenta.nombre(), cuenta.uuid(), url, resp.statusCode(), resp.body());
+            return cuenta.nombre() + ": HTTP " + resp.statusCode() + " url=" + url + " body=" + resp.body();
         } catch (Exception e) {
-            log.error("Error reenviando aviso a {} ({}): {}", cuenta.nombre(), cuenta.uuid(), e.toString());
-            return cuenta.nombre() + ": ERROR " + e.getClass().getSimpleName();
+            log.error("Error reenviando aviso a {} ({}): url={} {}", cuenta.nombre(), cuenta.uuid(), url, e.toString());
+            return cuenta.nombre() + ": ERROR " + e.getClass().getSimpleName() + " url=" + url;
         }
     }
 }
