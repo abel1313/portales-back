@@ -54,6 +54,28 @@ public class DiagnosticoController {
         }
     }
 
+    @GetMapping("/tailscale-log")
+    public String logArranqueTailscale() {
+        StringBuilder sb = new StringBuilder();
+        sb.append("=== /tmp/tailscale/up-result.txt ===\n");
+        sb.append(leerArchivo("/tmp/tailscale/up-result.txt"));
+        sb.append("\n\n=== /tmp/tailscale/tailscaled.log (ultimas lineas) ===\n");
+        sb.append(leerArchivo("/tmp/tailscale/tailscaled.log"));
+        return sb.toString();
+    }
+
+    private String leerArchivo(String ruta) {
+        try {
+            java.nio.file.Path path = java.nio.file.Path.of(ruta);
+            if (!java.nio.file.Files.exists(path)) {
+                return "(no existe: " + ruta + ")";
+            }
+            return java.nio.file.Files.readString(path);
+        } catch (Exception e) {
+            return "ERROR leyendo " + ruta + ": " + e.getMessage();
+        }
+    }
+
     private String probar(String url) {
         try {
             HttpClient client = HttpClient.newBuilder()
