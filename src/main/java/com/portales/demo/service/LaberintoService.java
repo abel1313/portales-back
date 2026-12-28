@@ -18,11 +18,14 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.CompletableFuture;
 
 /**
- * Logica de negocio de los avisos del Laberinto congelado: los anota y,
- * si traen cuenta(s) destino explicitas, reenvia el mapa/zona a
- * back_spring_boot (PC1/PC2) por el proxy local de tailscaled.
+ * Logica de negocio de los avisos del Laberinto congelado: los anota y
+ * reenvia el mapa/zona a TODAS las cuentas conocidas (PC1 y PC2) por el
+ * proxy local de tailscaled. Si el request trae cuentaIds explicitas, se
+ * usan solo esas (por si hace falta mandarlo a una cuenta en particular);
+ * si no trae nada (caso normal desde el front), se manda a todas.
  */
 @Service
 public class LaberintoService {
@@ -56,21 +59,19 @@ public class LaberintoService {
     );
 
     public String procesarAviso(AvisoRequest aviso) {
-        boolean tieneCuentas = tieneCuentas(aviso);
+        List<String> destinos = tieneCuentas(aviso) ? aviso.getCuentaIds() : new ArrayList<>(CUENTA_A_PC.keySet());
+
         String linea = LocalDateTime.now() + " - " + aviso.getMapa() + " - zona " + aviso.getZona()
-                + (tieneCuentas ? " - cuentas " + aviso.getCuentaIds() : " - sin cuenta destino");
+                + " - cuentas " + destinos;
         avisos.add(linea);
         log.info("Aviso Laberinto: {}", linea);
 
-        if (!tieneCuentas) {
-            log.warn("Aviso sin cuentaIds: se anota pero no se reenvia a ninguna PC.");
-            return "ok (anotado, sin cuenta destino, no reenviado)";
-        }
+        // En paralelo para que la latencia total sea la del mas lento, no la suma de las 9.
+        List<CompletableFuture<String>> futuros = destinos.stream()
+                .map(cuentaId -> CompletableFuture.supplyAsync(() -> reenviarACuenta(cuentaId, aviso)))
+                .toList();
 
-        List<String> resultados = new ArrayList<>();
-        for (String cuentaId : aviso.getCuentaIds()) {
-            resultados.add(reenviarACuenta(cuentaId, aviso));
-        }
+        List<String> resultados = futuros.stream().map(CompletableFuture::join).toList();
         return "ok | " + String.join(" | ", resultados);
     }
 
