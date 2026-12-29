@@ -11,11 +11,11 @@
       "aparecerPortal": 4
     },
     {
-      "namePortal": "alcyone",
+      "namePortal": "atlas C",
       "numeroPortal": 2,
       "descPortal": "der arriba",
-      "irZona": 0,
-      "aparecerPortal": 2
+      "irZona": 1,
+      "aparecerPortal": 4
     },
     {
       "namePortal": "atlas A",

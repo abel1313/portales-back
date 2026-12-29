@@ -28,8 +28,8 @@
       "namePortal": "atlas C",
       "numeroPortal": 4,
       "descPortal": "der abajo",
-      "irZona": 0,
-      "aparecerPortal": 4
+      "irZona": 3,
+      "aparecerPortal": 1
     }
   ]
 }

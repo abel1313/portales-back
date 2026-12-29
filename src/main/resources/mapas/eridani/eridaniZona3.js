@@ -4,11 +4,11 @@
   "numeroZona": 3,
   "listPortales": [
     {
-      "namePortal": "volantis",
+      "namePortal": "atlas A",
       "numeroPortal": 1,
       "descPortal": "izq arriba",
       "irZona": 3,
-      "aparecerPortal": 1
+      "aparecerPortal": 2
     },
     {
       "namePortal": "volantis",

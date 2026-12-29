@@ -18,11 +18,11 @@
       "aparecerPortal": 4
     },
     {
-      "namePortal": "aquila",
+      "namePortal": "sirius",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 2,
-      "aparecerPortal": 3
+      "irZona": 3,
+      "aparecerPortal": 1
     },
     {
       "namePortal": "maia",

@@ -4,10 +4,10 @@
   "numeroZona": 2,
   "listPortales": [
     {
-      "namePortal": "atlas B",
+      "namePortal": "cygni",
       "numeroPortal": 1,
       "descPortal": "izq arriba",
-      "irZona": 2,
+      "irZona": 1,
       "aparecerPortal": 1
     },
     {

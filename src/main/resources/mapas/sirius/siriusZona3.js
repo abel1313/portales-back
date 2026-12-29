@@ -18,11 +18,11 @@
       "aparecerPortal": 1
     },
     {
-      "namePortal": "volantis",
+      "namePortal": "atlas C",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 3,
-      "aparecerPortal": 3
+      "irZona": 0,
+      "aparecerPortal": 1
     },
     {
       "namePortal": "maia",

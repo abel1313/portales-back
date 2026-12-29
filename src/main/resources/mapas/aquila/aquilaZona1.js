@@ -25,11 +25,11 @@
       "aparecerPortal": 4
     },
     {
-      "namePortal": "auriga",
+      "namePortal": "orion",
       "numeroPortal": 4,
       "descPortal": "der abajo",
       "irZona": 1,
-      "aparecerPortal": 4
+      "aparecerPortal": 1
     }
   ]
 }

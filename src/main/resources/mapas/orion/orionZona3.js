@@ -21,8 +21,8 @@
       "namePortal": "persei",
       "numeroPortal": 3,
       "descPortal": "izq abajo",
-      "irZona": 3,
-      "aparecerPortal": 3
+      "irZona": 2,
+      "aparecerPortal": 4
     },
     {
       "namePortal": "orion",

@@ -15,7 +15,7 @@
       "numeroPortal": 2,
       "descPortal": "der arriba",
       "irZona": 1,
-      "aparecerPortal": 2
+      "aparecerPortal": 1
     },
     {
       "namePortal": "sirius",
